@@ -1,0 +1,20 @@
+{
+  "sources": [
+    {
+      "label": "FE Reference Handbook 10.5 (local PDF)",
+      "url": "C:\\Users\\Richmond Owusu Duah\\OneDrive\\Documents\\FE_Exams_April_22\\fe-handbook-10-5.pdf"
+    },
+    {
+      "label": "NCEES FE outcomes-assessment white paper appendix (current July 2020 FE Civil topic ranges)",
+      "url": "https://ncees.org/wp-content/uploads/2022/08/FEOAT-white-paper-2021_final-1.pdf"
+    },
+    {
+      "label": "PrepFE FE Civil topic page",
+      "url": "https://www.prepfe.com/fe-exams/disciplines/civil"
+    },
+    {
+      "label": "PrepFE FE Civil topic checklist",
+      "url": "https://www.prepfe.com/FE-Civil-Topic-Checklist.pdf"
+    }
+  ]
+}

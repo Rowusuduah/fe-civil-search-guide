@@ -1,0 +1,1790 @@
+{
+  "top_keywords": [
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "rational formula",
+      "keyword": "rational formula",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.290",
+      "notes": "Textbook/prep phrasing crosswalk: search \"peak runoff equation\" in your own notes, but use the handbook term \"Rational Formula\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Manning's equation",
+      "keyword": "manning's equation",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.297",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Hazen-Williams equation",
+      "keyword": "hazen-williams equation",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.297",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Darcy's law",
+      "keyword": "darcy's law",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.292",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "Darcy-Weisbach equation",
+      "keyword": "darcy-weisbach equation",
+      "handbook_section": "Fluid Mechanics - Consequences of Fluid Flow",
+      "page_range": "p.182",
+      "notes": "Textbook/prep phrasing crosswalk: search \"moody diagram\" in your own notes, but use the handbook term \"Darcy-Weisbach equation\"."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "Bernoulli equation",
+      "keyword": "bernoulli equation",
+      "handbook_section": "Fluid Mechanics - Fluid flow characterization",
+      "page_range": "p.181",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "continuity equation",
+      "keyword": "continuity equation",
+      "handbook_section": "Fluid Mechanics - Principles of One-Dimensional Fluid Flow",
+      "page_range": "p.180",
+      "notes": "Textbook/prep phrasing crosswalk: search \"continuity\" in your own notes, but use the handbook term \"continuity equation\"."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "Reynolds number",
+      "keyword": "reynolds number",
+      "handbook_section": "Fluid Mechanics - Fluid flow characterization",
+      "page_range": "p.181",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Hydraulic Conductivity/Permeability",
+      "keyword": "hydraulic conductivity/permeability",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291",
+      "notes": "Textbook/prep phrasing crosswalk: search \"hydraulic conductivity\" in your own notes, but use the handbook term \"Hydraulic Conductivity/Permeability\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Effective stress",
+      "keyword": "effective stress",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263",
+      "notes": "Textbook/prep phrasing crosswalk: search \"effective stress\" in your own notes, but use the handbook term \"Effective stress\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Plasticity index",
+      "keyword": "plasticity index",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Textbook/prep phrasing crosswalk: search \"atterberg limits\" in your own notes, but use the handbook term \"Plasticity index\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Coefficient of uniformity",
+      "keyword": "coefficient of uniformity",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Use for soil gradation lookup. Exact equation on the geotechnical page."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Coefficient of concavity (or curvature)",
+      "keyword": "coefficient of concavity (or curvature)",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Use for soil gradation lookup. Exact equation on the geotechnical page."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "MOHR-COULOMB",
+      "keyword": "mohr-coulomb",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.262",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "ultimate bearing capacity",
+      "keyword": "ultimate bearing capacity",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.264",
+      "notes": "Textbook/prep phrasing crosswalk: search \"terzaghi bearing capacity\" in your own notes, but use the handbook term \"Ultimate Bearing Capacity\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "horizontal stress profiles and forces",
+      "keyword": "horizontal stress profiles and forces",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263",
+      "notes": "Textbook/prep phrasing crosswalk: search \"retaining wall pressure\" in your own notes, but use the handbook term \"Horizontal Stress Profiles and Forces\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "retaining walls",
+      "keyword": "retaining walls",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.264",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Phase Relationships",
+      "keyword": "phase relationships",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.259",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "SOIL CONSOLIDATION CURVE OVER CONSOLIDATED CLAY",
+      "keyword": "soil consolidation curve over consolidated clay",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Textbook/prep phrasing crosswalk: search \"consolidation\" in your own notes, but use the handbook term \"SOIL CONSOLIDATION CURVE OVER CONSOLIDATED CLAY\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Compression index",
+      "keyword": "compression index",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.261",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Recompression index",
+      "keyword": "recompression index",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.261",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Factor of safety against seepage liquefaction",
+      "keyword": "factor of safety against seepage liquefaction",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Unified Soil Classification System",
+      "keyword": "unified soil classification system",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.267",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "wind loads",
+      "keyword": "wind loads",
+      "handbook_section": "Civil Engineering - Design of Reinforced Concrete Components (ACI 318-14)",
+      "page_range": "p.274",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "load combinations using strength design (LRFD)",
+      "keyword": "load combinations using strength design (lrfd)",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"tributary area\" in your own notes, but use the handbook term \"Load Combinations using Strength Design (LRFD)\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "load combinations using allowable stress design (ASD)",
+      "keyword": "load combinations using allowable stress design (asd)",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"asd\" in your own notes, but use the handbook term \"Load Combinations using Allowable Stress Design (ASD)\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "live load reduction",
+      "keyword": "live load reduction",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"live load reduction\" in your own notes, but use the handbook term \"Live Load Reduction\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "flat roof snow loads",
+      "keyword": "flat roof snow loads",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.273",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beams--flexure",
+      "keyword": "beams--flexure",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275",
+      "notes": "Textbook/prep phrasing crosswalk: search \"flexural stress\" in your own notes, but use the handbook term \"beams--flexure\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beams--shear",
+      "keyword": "beams--shear",
+      "handbook_section": "Civil Engineering - Beams—Shear",
+      "page_range": "p.276",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "resistance factors",
+      "keyword": "resistance factors",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "short columns",
+      "keyword": "short columns",
+      "handbook_section": "Civil Engineering - Short Columns",
+      "page_range": "p.278",
+      "notes": "Textbook/prep phrasing crosswalk: search \"column design\" in your own notes, but use the handbook term \"Short Columns\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "design of steel components (ANSI/AISC 360-16) LRFD, ASD",
+      "keyword": "design of steel components (ansi/aisc 360-16) lrfd asd",
+      "handbook_section": "Civil Engineering - Design of Steel Components (ANSI/AISC 360-16) LRFD, ASD E = 29,000 ksi",
+      "page_range": "p.281",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "General FE Reference",
+      "concept": "W Shapes – Selection by Zx Zx",
+      "keyword": "w shapes - selection by zx zx",
+      "handbook_section": "Civil Engineering - W Shapes – Selection by Zx Zx",
+      "page_range": "p.285",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "General FE Reference",
+      "concept": "available strength in axial compression, W shapes",
+      "keyword": "available strength in axial compression w shapes",
+      "handbook_section": "Civil Engineering - W Shapes – Selection by Zx Zx",
+      "page_range": "p.289",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "influence lines for beams and trusses",
+      "keyword": "influence lines for beams and trusses",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beam stiffness and moment carryover",
+      "keyword": "beam stiffness and moment carryover",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "truss deflection by unit load method",
+      "keyword": "truss deflection by unit load method",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Textbook/prep phrasing crosswalk: search \"unit load method\" in your own notes, but use the handbook term \"Truss Deflection by Unit Load Method\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "frame deflection by unit load method",
+      "keyword": "frame deflection by unit load method",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.269",
+      "notes": "Textbook/prep phrasing crosswalk: search \"virtual work\" in your own notes, but use the handbook term \"Frame Deflection by Unit Load Method\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "member fixed-end moments (magnitudes)",
+      "keyword": "member fixed-end moments (magnitudes)",
+      "handbook_section": "Civil Engineering - Stability, Determinacy, and Classification of Structures",
+      "page_range": "p.271",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "Peak Hour Factor",
+      "keyword": "peak hour factor",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300",
+      "notes": "Textbook/prep phrasing crosswalk: search \"peak hour factor\" in your own notes, but use the handbook term \"Peak Hour Factor\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "traffic signal timing",
+      "keyword": "traffic signal timing",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "stopping sight distance",
+      "keyword": "stopping sight distance",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300",
+      "notes": "Textbook/prep phrasing crosswalk: search \"sight distance\" in your own notes, but use the handbook term \"Stopping Sight Distance\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "vertical curves",
+      "keyword": "vertical curves",
+      "handbook_section": "Civil Engineering - Vertical Curves",
+      "page_range": "p.301",
+      "notes": "Textbook/prep phrasing crosswalk: search \"vertical curve k\" in your own notes, but use the handbook term \"Vertical Curves\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "horizontal curves",
+      "keyword": "horizontal curves",
+      "handbook_section": "Civil Engineering - Horizontal Curves",
+      "page_range": "p.302",
+      "notes": "Textbook/prep phrasing crosswalk: search \"horizontal curve\" in your own notes, but use the handbook term \"Horizontal Curves\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "Greenshields model",
+      "keyword": "greenshields model",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306",
+      "notes": "Textbook/prep phrasing crosswalk: search \"greenshields\" in your own notes, but use the handbook term \"Greenshields Model\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "gravity model",
+      "keyword": "gravity model",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "logit models",
+      "keyword": "logit models",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.307",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "traffic flow relationships",
+      "keyword": "traffic flow relationships",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306",
+      "notes": "Textbook/prep phrasing crosswalk: search \"traffic density speed flow\" in your own notes, but use the handbook term \"Traffic Flow Relationships\"."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "Latitudes and Departures",
+      "keyword": "latitudes and departures",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Textbook/prep phrasing crosswalk: search \"latitude and departure\" in your own notes, but use the handbook term \"Latitudes and Departures\"."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "earthwork formulas",
+      "keyword": "earthwork formulas",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Textbook/prep phrasing crosswalk: search \"average end area\" in your own notes, but use the handbook term \"Earthwork formulas\"."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "Average End Area Formula",
+      "keyword": "average end area formula",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "Prismoidal Formula",
+      "keyword": "prismoidal formula",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "area formulas",
+      "keyword": "area formulas",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.310",
+      "notes": "Textbook/prep phrasing crosswalk: search \"trapezoidal rule\" in your own notes, but use the handbook term \"Area formulas\"."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "MASS HAUL DIAGRAM",
+      "keyword": "mass haul diagram",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "High-value chart/table/diagram search."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "earned-value analysis",
+      "keyword": "earned-value analysis",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.310",
+      "notes": "Textbook/prep phrasing crosswalk: search \"earned value\" in your own notes, but use the handbook term \"Earned-Value Analysis\"."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "CPM precedence relationships",
+      "keyword": "cpm precedence relationships",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.310",
+      "notes": "Textbook/prep phrasing crosswalk: search \"critical path\" in your own notes, but use the handbook term \"CPM precedence relationships\"."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "cost performance index",
+      "keyword": "cost performance index",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311",
+      "notes": "Textbook/prep phrasing crosswalk: search \"cost performance index\" in your own notes, but use the handbook term \"cost performance index\"."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "schedule performance index",
+      "keyword": "schedule performance index",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "forecasting",
+      "keyword": "forecasting",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "interest rate tables",
+      "keyword": "interest rate tables",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.232",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "benefit-cost analysis",
+      "keyword": "benefit-cost analysis",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.231",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "breakeven analysis",
+      "keyword": "breakeven analysis",
+      "handbook_section": "Engineering Economics - Non-Annual Compounding",
+      "page_range": "p.230",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "book value",
+      "keyword": "book value",
+      "handbook_section": "Engineering Economics - Non-Annual Compounding",
+      "page_range": "p.230",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "MACRS FACTORS",
+      "keyword": "macrs factors",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.231",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Statics",
+      "concept": "equilibrium requirements, system of forces",
+      "keyword": "equilibrium requirements system of forces",
+      "handbook_section": "Statics - Force (Two Dimensions)",
+      "page_range": "p.94",
+      "notes": "Textbook/prep phrasing crosswalk: search \"free body diagram\" in your own notes, but use the handbook term \"equilibrium requirements, system of forces\"."
+    },
+    {
+      "subject": "Statics",
+      "concept": "plane truss: method of joints",
+      "keyword": "plane truss method of joints",
+      "handbook_section": "Statics - Screw Thread",
+      "page_range": "p.97",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Statics",
+      "concept": "plane truss: method of sections",
+      "keyword": "plane truss method of sections",
+      "handbook_section": "Statics - Screw Thread",
+      "page_range": "p.97",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Statics",
+      "concept": "moment of inertia parallel axis theorem",
+      "keyword": "moment of inertia parallel axis theorem",
+      "handbook_section": "Statics - Centroids of Masses, Areas, Lengths, and Volumes",
+      "page_range": "p.95",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "stresses in beams",
+      "keyword": "stresses in beams",
+      "handbook_section": "Mechanics of Materials - Beams",
+      "page_range": "p.134",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "simply supported beam slopes and deflections",
+      "keyword": "simply supported beam slopes and deflections",
+      "handbook_section": "Mechanics of Materials - Elastic Strain Energy",
+      "page_range": "p.139",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "cantilevered beam slopes and deflections",
+      "keyword": "cantilevered beam slopes and deflections",
+      "handbook_section": "Mechanics of Materials - Elastic Strain Energy",
+      "page_range": "p.140",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "Mohr's Circle--Stress, 2D",
+      "keyword": "mohr's circle--stress 2d",
+      "handbook_section": "Mechanics of Materials - Stress and Strain",
+      "page_range": "p.132",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "principal stresses",
+      "keyword": "principal stresses",
+      "handbook_section": "Mechanics of Materials - Stress and Strain",
+      "page_range": "p.131",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "uniaxial loading and deformation",
+      "keyword": "uniaxial loading and deformation",
+      "handbook_section": "Mechanics of Materials - Cylindrical Pressure Vessel",
+      "page_range": "p.130",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "cylindrical pressure vessel",
+      "keyword": "cylindrical pressure vessel",
+      "handbook_section": "Mechanics of Materials - Cylindrical Pressure Vessel",
+      "page_range": "p.130",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "circular pipe head loss equation",
+      "keyword": "circular pipe head loss equation",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.298",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Hydraulic-Element (Partial Flow) Graph for Circular Sewers",
+      "keyword": "hydraulic-element (partial flow) graph for circular sewers",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.295",
+      "notes": "High-value chart/table/diagram search."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Specific Energy",
+      "keyword": "specific energy",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.295",
+      "notes": "Textbook/prep phrasing crosswalk: search \"specific energy\" in your own notes, but use the handbook term \"Specific Energy\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "specific energy diagram",
+      "keyword": "specific energy diagram",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.296",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "momentum depth diagram",
+      "keyword": "momentum depth diagram",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.296",
+      "notes": "Textbook/prep phrasing crosswalk: search \"momentum depth\" in your own notes, but use the handbook term \"Momentum Depth Diagram\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "hydraulic jump",
+      "keyword": "hydraulic jump",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.297",
+      "notes": "Textbook/prep phrasing crosswalk: search \"hydraulic jump\" in your own notes, but use the handbook term \"Hydraulic Jump\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Formula for Calculating Rated Capacity at 20 psi from Fire Hydrant",
+      "keyword": "formula for calculating rated capacity at 20 psi from fire hydrant",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.299",
+      "notes": "Textbook/prep phrasing crosswalk: search \"hydrant flow\" in your own notes, but use the handbook term \"Formula for Calculating Rated Capacity at 20 psi from Fire Hydrant\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "fire sprinkler discharge",
+      "keyword": "fire sprinkler discharge",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.299",
+      "notes": "Textbook/prep phrasing crosswalk: search \"sprinkler discharge\" in your own notes, but use the handbook term \"Fire Sprinkler Discharge\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "sprinkler K factors",
+      "keyword": "sprinkler k factors",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.299",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "unit hydrograph",
+      "keyword": "unit hydrograph",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.292",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "lake classification",
+      "keyword": "lake classification",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Values of Hazen-Williams Coefficient C",
+      "keyword": "values of hazen-williams coefficient c",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.298",
+      "notes": "Pipe-material coefficient table directly under Hazen-Williams."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "numerical methods",
+      "keyword": "numerical methods",
+      "handbook_section": "Mathematics - Numerical Methods",
+      "page_range": "p.61",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "quadratic equation",
+      "keyword": "quadratic equation",
+      "handbook_section": "Mathematics - Quadratic Equation",
+      "page_range": "p.36",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "Law of Sines = =",
+      "keyword": "law of sines",
+      "handbook_section": "Mathematics - Trigonometry",
+      "page_range": "p.38",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "Law of Cosines",
+      "keyword": "law of cosines",
+      "handbook_section": "Mathematics - Trigonometry",
+      "page_range": "p.38",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "differential equations",
+      "keyword": "differential equations",
+      "handbook_section": "Mathematics - Progression and Series",
+      "page_range": "p.52",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "hypothesis testing",
+      "keyword": "hypothesis testing",
+      "handbook_section": "Engineering Probability and Statistics - Hypothesis Testing",
+      "page_range": "p.70",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "Bayes' theorem",
+      "keyword": "bayes' theorem",
+      "handbook_section": "Engineering Probability and Statistics - Probability Functions, Distributions, and Expected Values",
+      "page_range": "p.65",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "least squares",
+      "keyword": "least squares",
+      "handbook_section": "Engineering Probability and Statistics - Propagation of Error",
+      "page_range": "p.69",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "One-Way ANOVA Table",
+      "keyword": "one-way anova table",
+      "handbook_section": "Engineering Probability and Statistics - Hypothesis Testing",
+      "page_range": "p.71",
+      "notes": "High-value chart/table/diagram search."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "confidence interval for slope",
+      "keyword": "confidence interval for slope",
+      "handbook_section": "Engineering Probability and Statistics - Hypothesis Testing",
+      "page_range": "p.70",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Ethics and Professional Practice",
+      "concept": "code of ethics",
+      "keyword": "code of ethics",
+      "handbook_section": "Ethics and Professional Practice - Code of Ethics",
+      "page_range": "p.4",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Ethics and Professional Practice",
+      "concept": "general requirements for licensure",
+      "keyword": "general requirements for licensure",
+      "handbook_section": "Ethics and Professional Practice - 2024–25 Model Law, Section 110.20 Definitions",
+      "page_range": "p.8",
+      "notes": "Index-seeded exact handbook vocabulary."
+    }
+  ],
+  "top_formulas": [
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "rational formula",
+      "keyword": "rational formula",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.290",
+      "notes": "Textbook/prep phrasing crosswalk: search \"peak runoff equation\" in your own notes, but use the handbook term \"Rational Formula\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Manning's equation",
+      "keyword": "manning's equation",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.297",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Hazen-Williams equation",
+      "keyword": "hazen-williams equation",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.297",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Darcy's law",
+      "keyword": "darcy's law",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.292",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "Darcy-Weisbach equation",
+      "keyword": "darcy-weisbach equation",
+      "handbook_section": "Fluid Mechanics - Consequences of Fluid Flow",
+      "page_range": "p.182",
+      "notes": "Textbook/prep phrasing crosswalk: search \"moody diagram\" in your own notes, but use the handbook term \"Darcy-Weisbach equation\"."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "Bernoulli equation",
+      "keyword": "bernoulli equation",
+      "handbook_section": "Fluid Mechanics - Fluid flow characterization",
+      "page_range": "p.181",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "continuity equation",
+      "keyword": "continuity equation",
+      "handbook_section": "Fluid Mechanics - Principles of One-Dimensional Fluid Flow",
+      "page_range": "p.180",
+      "notes": "Textbook/prep phrasing crosswalk: search \"continuity\" in your own notes, but use the handbook term \"continuity equation\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Hydraulic Conductivity/Permeability",
+      "keyword": "hydraulic conductivity/permeability",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291",
+      "notes": "Textbook/prep phrasing crosswalk: search \"hydraulic conductivity\" in your own notes, but use the handbook term \"Hydraulic Conductivity/Permeability\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Effective stress",
+      "keyword": "effective stress",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263",
+      "notes": "Textbook/prep phrasing crosswalk: search \"effective stress\" in your own notes, but use the handbook term \"Effective stress\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Plasticity index",
+      "keyword": "plasticity index",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Textbook/prep phrasing crosswalk: search \"atterberg limits\" in your own notes, but use the handbook term \"Plasticity index\"."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Coefficient of uniformity",
+      "keyword": "coefficient of uniformity",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Use for soil gradation lookup. Exact equation on the geotechnical page."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Coefficient of concavity (or curvature)",
+      "keyword": "coefficient of concavity (or curvature)",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Use for soil gradation lookup. Exact equation on the geotechnical page."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Factor of safety against seepage liquefaction",
+      "keyword": "factor of safety against seepage liquefaction",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Compression index",
+      "keyword": "compression index",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.261",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "Recompression index",
+      "keyword": "recompression index",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.261",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "MOHR-COULOMB",
+      "keyword": "mohr-coulomb",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.262",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Geotechnical Engineering",
+      "concept": "ultimate bearing capacity",
+      "keyword": "ultimate bearing capacity",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.264",
+      "notes": "Textbook/prep phrasing crosswalk: search \"terzaghi bearing capacity\" in your own notes, but use the handbook term \"Ultimate Bearing Capacity\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "load combinations using strength design (LRFD)",
+      "keyword": "load combinations using strength design (lrfd)",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"tributary area\" in your own notes, but use the handbook term \"Load Combinations using Strength Design (LRFD)\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "load combinations using allowable stress design (ASD)",
+      "keyword": "load combinations using allowable stress design (asd)",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"asd\" in your own notes, but use the handbook term \"Load Combinations using Allowable Stress Design (ASD)\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "live load reduction",
+      "keyword": "live load reduction",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"live load reduction\" in your own notes, but use the handbook term \"Live Load Reduction\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "resistance factors",
+      "keyword": "resistance factors",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beams--flexure",
+      "keyword": "beams--flexure",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275",
+      "notes": "Textbook/prep phrasing crosswalk: search \"flexural stress\" in your own notes, but use the handbook term \"beams--flexure\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beams--shear",
+      "keyword": "beams--shear",
+      "handbook_section": "Civil Engineering - Beams—Shear",
+      "page_range": "p.276",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "short columns",
+      "keyword": "short columns",
+      "handbook_section": "Civil Engineering - Short Columns",
+      "page_range": "p.278",
+      "notes": "Textbook/prep phrasing crosswalk: search \"column design\" in your own notes, but use the handbook term \"Short Columns\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beam stiffness and moment carryover",
+      "keyword": "beam stiffness and moment carryover",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "truss deflection by unit load method",
+      "keyword": "truss deflection by unit load method",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Textbook/prep phrasing crosswalk: search \"unit load method\" in your own notes, but use the handbook term \"Truss Deflection by Unit Load Method\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "frame deflection by unit load method",
+      "keyword": "frame deflection by unit load method",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.269",
+      "notes": "Textbook/prep phrasing crosswalk: search \"virtual work\" in your own notes, but use the handbook term \"Frame Deflection by Unit Load Method\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "member fixed-end moments (magnitudes)",
+      "keyword": "member fixed-end moments (magnitudes)",
+      "handbook_section": "Civil Engineering - Stability, Determinacy, and Classification of Structures",
+      "page_range": "p.271",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "circular pipe head loss equation",
+      "keyword": "circular pipe head loss equation",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.298",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Formula for Calculating Rated Capacity at 20 psi from Fire Hydrant",
+      "keyword": "formula for calculating rated capacity at 20 psi from fire hydrant",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.299",
+      "notes": "Textbook/prep phrasing crosswalk: search \"hydrant flow\" in your own notes, but use the handbook term \"Formula for Calculating Rated Capacity at 20 psi from Fire Hydrant\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "sprinkler K factors",
+      "keyword": "sprinkler k factors",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.299",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "Peak Hour Factor",
+      "keyword": "peak hour factor",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300",
+      "notes": "Textbook/prep phrasing crosswalk: search \"peak hour factor\" in your own notes, but use the handbook term \"Peak Hour Factor\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "traffic signal timing",
+      "keyword": "traffic signal timing",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "stopping sight distance",
+      "keyword": "stopping sight distance",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300",
+      "notes": "Textbook/prep phrasing crosswalk: search \"sight distance\" in your own notes, but use the handbook term \"Stopping Sight Distance\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "vertical curves",
+      "keyword": "vertical curves",
+      "handbook_section": "Civil Engineering - Vertical Curves",
+      "page_range": "p.301",
+      "notes": "Textbook/prep phrasing crosswalk: search \"vertical curve k\" in your own notes, but use the handbook term \"Vertical Curves\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "horizontal curves",
+      "keyword": "horizontal curves",
+      "handbook_section": "Civil Engineering - Horizontal Curves",
+      "page_range": "p.302",
+      "notes": "Textbook/prep phrasing crosswalk: search \"horizontal curve\" in your own notes, but use the handbook term \"Horizontal Curves\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "Greenshields model",
+      "keyword": "greenshields model",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306",
+      "notes": "Textbook/prep phrasing crosswalk: search \"greenshields\" in your own notes, but use the handbook term \"Greenshields Model\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "gravity model",
+      "keyword": "gravity model",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "logit models",
+      "keyword": "logit models",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.307",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "Average End Area Formula",
+      "keyword": "average end area formula",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "Prismoidal Formula",
+      "keyword": "prismoidal formula",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "earned-value analysis",
+      "keyword": "earned-value analysis",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.310",
+      "notes": "Textbook/prep phrasing crosswalk: search \"earned value\" in your own notes, but use the handbook term \"Earned-Value Analysis\"."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "cost performance index",
+      "keyword": "cost performance index",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311",
+      "notes": "Textbook/prep phrasing crosswalk: search \"cost performance index\" in your own notes, but use the handbook term \"cost performance index\"."
+    },
+    {
+      "subject": "Construction Engineering",
+      "concept": "schedule performance index",
+      "keyword": "schedule performance index",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "interest rate tables",
+      "keyword": "interest rate tables",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.232",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "benefit-cost analysis",
+      "keyword": "benefit-cost analysis",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.231",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "Bayes' theorem",
+      "keyword": "bayes' theorem",
+      "handbook_section": "Engineering Probability and Statistics - Probability Functions, Distributions, and Expected Values",
+      "page_range": "p.65",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "least squares",
+      "keyword": "least squares",
+      "handbook_section": "Engineering Probability and Statistics - Propagation of Error",
+      "page_range": "p.69",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "Law of Sines = =",
+      "keyword": "law of sines",
+      "handbook_section": "Mathematics - Trigonometry",
+      "page_range": "p.38",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "Mathematics and Statistics",
+      "concept": "Law of Cosines",
+      "keyword": "law of cosines",
+      "handbook_section": "Mathematics - Trigonometry",
+      "page_range": "p.38",
+      "notes": "Direct formula/law style heading."
+    }
+  ],
+  "top_symbols": [
+    {
+      "symbol": "Q=CiA",
+      "concept": "rational formula",
+      "subject": "Water Resources and Environmental Engineering",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.290"
+    },
+    {
+      "symbol": "Mc/I",
+      "concept": "beams--flexure",
+      "subject": "Structural Engineering",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275"
+    },
+    {
+      "symbol": "σ=Mc/I",
+      "concept": "beams--flexure",
+      "subject": "Structural Engineering",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275"
+    },
+    {
+      "symbol": "S=I/c",
+      "concept": "beams--flexure",
+      "subject": "Structural Engineering",
+      "handbook_section": "Civil Engineering - Resistance Factors, φ",
+      "page_range": "p.275"
+    },
+    {
+      "symbol": "τ=VQ/It",
+      "concept": "beams--shear",
+      "subject": "Structural Engineering",
+      "handbook_section": "Civil Engineering - Beams—Shear",
+      "page_range": "p.276"
+    },
+    {
+      "symbol": "Q=VA",
+      "concept": "continuity equation",
+      "subject": "Fluid Mechanics",
+      "handbook_section": "Fluid Mechanics - Principles of One-Dimensional Fluid Flow",
+      "page_range": "p.180"
+    },
+    {
+      "symbol": "A1V1=A2V2",
+      "concept": "continuity equation",
+      "subject": "Fluid Mechanics",
+      "handbook_section": "Fluid Mechanics - Principles of One-Dimensional Fluid Flow",
+      "page_range": "p.180"
+    },
+    {
+      "symbol": "p/γ+V^2/2g+z",
+      "concept": "Bernoulli equation",
+      "subject": "Fluid Mechanics",
+      "handbook_section": "Fluid Mechanics - Fluid flow characterization",
+      "page_range": "p.181"
+    },
+    {
+      "symbol": "hf=f(L/D)(V^2/2g)",
+      "concept": "Darcy-Weisbach equation",
+      "subject": "Fluid Mechanics",
+      "handbook_section": "Fluid Mechanics - Consequences of Fluid Flow",
+      "page_range": "p.182"
+    },
+    {
+      "symbol": "Re",
+      "concept": "Reynolds number",
+      "subject": "Fluid Mechanics",
+      "handbook_section": "Fluid Mechanics - Fluid flow characterization",
+      "page_range": "p.181"
+    },
+    {
+      "symbol": "K=Q/(iAte)",
+      "concept": "Hydraulic Conductivity/Permeability",
+      "subject": "Water Resources and Environmental Engineering",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291"
+    },
+    {
+      "symbol": "v=Ki",
+      "concept": "Hydraulic Conductivity/Permeability",
+      "subject": "Water Resources and Environmental Engineering",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291"
+    },
+    {
+      "symbol": "PI=LL-PL",
+      "concept": "Plasticity index",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260"
+    },
+    {
+      "symbol": "Cu=D60/D10",
+      "concept": "Coefficient of uniformity",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260"
+    },
+    {
+      "symbol": "Cc=(D30)^2/(D10D60)",
+      "concept": "Coefficient of concavity (or curvature)",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.260"
+    },
+    {
+      "symbol": "σ'=σ-u",
+      "concept": "Effective stress",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263"
+    },
+    {
+      "symbol": "Ka",
+      "concept": "horizontal stress profiles and forces",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263"
+    },
+    {
+      "symbol": "Kp",
+      "concept": "horizontal stress profiles and forces",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263"
+    },
+    {
+      "symbol": "Ko",
+      "concept": "horizontal stress profiles and forces",
+      "subject": "Geotechnical Engineering",
+      "handbook_section": "Civil Engineering - Geotechnical",
+      "page_range": "p.263"
+    },
+    {
+      "symbol": "Pcr=π^2EI/(KL)^2",
+      "concept": "Euler's Formula",
+      "subject": "Structural Engineering",
+      "handbook_section": "Mechanics of Materials - Columns",
+      "page_range": "p.136"
+    },
+    {
+      "symbol": "PHF",
+      "concept": "Peak Hour Factor",
+      "subject": "Transportation Engineering",
+      "handbook_section": "Civil Engineering - Transportation",
+      "page_range": "p.300"
+    },
+    {
+      "symbol": "u=uf(1-k/kj)",
+      "concept": "Greenshields model",
+      "subject": "Transportation Engineering",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306"
+    },
+    {
+      "symbol": "P(i)=e^Ui/Σe^Uj",
+      "concept": "logit models",
+      "subject": "Transportation Engineering",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.307"
+    },
+    {
+      "symbol": "Tij",
+      "concept": "gravity model",
+      "subject": "Transportation Engineering",
+      "handbook_section": "Civil Engineering - Traffic Flow Relationships",
+      "page_range": "p.306"
+    },
+    {
+      "symbol": "CPI",
+      "concept": "cost performance index",
+      "subject": "Construction Engineering",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311"
+    },
+    {
+      "symbol": "SPI",
+      "concept": "schedule performance index",
+      "subject": "Construction Engineering",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311"
+    },
+    {
+      "symbol": "ETC",
+      "concept": "forecasting",
+      "subject": "Construction Engineering",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311"
+    },
+    {
+      "symbol": "EAC",
+      "concept": "forecasting",
+      "subject": "Construction Engineering",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.311"
+    },
+    {
+      "symbol": "P/A",
+      "concept": "interest rate tables",
+      "subject": "Engineering Economics",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.232"
+    },
+    {
+      "symbol": "F/P",
+      "concept": "interest rate tables",
+      "subject": "Engineering Economics",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.232"
+    }
+  ],
+  "top_tables": [
+    {
+      "subject": "Engineering Economics",
+      "concept": "interest rate tables",
+      "keyword": "interest rate tables",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.232",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Engineering Economics",
+      "concept": "MACRS FACTORS",
+      "keyword": "macrs factors",
+      "handbook_section": "Engineering Economics - Benefit-Cost Analysis",
+      "page_range": "p.231",
+      "notes": "Direct formula/law style heading."
+    },
+    {
+      "subject": "General FE Reference",
+      "concept": "W Shapes – Selection by Zx Zx",
+      "keyword": "w shapes - selection by zx zx",
+      "handbook_section": "Civil Engineering - W Shapes – Selection by Zx Zx",
+      "page_range": "p.285",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "General FE Reference",
+      "concept": "available strength in axial compression, W shapes",
+      "keyword": "available strength in axial compression w shapes",
+      "handbook_section": "Civil Engineering - W Shapes – Selection by Zx Zx",
+      "page_range": "p.289",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "ASTM standard reinforcement bars",
+      "keyword": "astm standard reinforcement bars",
+      "handbook_section": "Civil Engineering - Beams—Shear",
+      "page_range": "p.277",
+      "notes": "Textbook/prep phrasing crosswalk: search \"rebar size\" in your own notes, but use the handbook term \"ASTM standard reinforcement bars\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "wind loads",
+      "keyword": "wind loads",
+      "handbook_section": "Civil Engineering - Design of Reinforced Concrete Components (ACI 318-14)",
+      "page_range": "p.274",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "load combinations using strength design (LRFD)",
+      "keyword": "load combinations using strength design (lrfd)",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"tributary area\" in your own notes, but use the handbook term \"Load Combinations using Strength Design (LRFD)\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "load combinations using allowable stress design (ASD)",
+      "keyword": "load combinations using allowable stress design (asd)",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"asd\" in your own notes, but use the handbook term \"Load Combinations using Allowable Stress Design (ASD)\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "live load reduction",
+      "keyword": "live load reduction",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.272",
+      "notes": "Textbook/prep phrasing crosswalk: search \"live load reduction\" in your own notes, but use the handbook term \"Live Load Reduction\"."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "flat roof snow loads",
+      "keyword": "flat roof snow loads",
+      "handbook_section": "Civil Engineering - Structural Design Loads (ASCE 7-16)",
+      "page_range": "p.273",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "influence lines for beams and trusses",
+      "keyword": "influence lines for beams and trusses",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "member fixed-end moments (magnitudes)",
+      "keyword": "member fixed-end moments (magnitudes)",
+      "handbook_section": "Civil Engineering - Stability, Determinacy, and Classification of Structures",
+      "page_range": "p.271",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Structural Engineering",
+      "concept": "beam stiffness and moment carryover",
+      "keyword": "beam stiffness and moment carryover",
+      "handbook_section": "Civil Engineering - Structural Analysis",
+      "page_range": "p.268",
+      "notes": "Page-heading concept extracted from handbook text."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "lake classification",
+      "keyword": "lake classification",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "evapotranspiration rates for grasses",
+      "keyword": "evapotranspiration rates for grasses",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.291",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "unit hydrograph",
+      "keyword": "unit hydrograph",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.292",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Hydraulic-Element (Partial Flow) Graph for Circular Sewers",
+      "keyword": "hydraulic-element (partial flow) graph for circular sewers",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.295",
+      "notes": "High-value chart/table/diagram search."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "specific energy diagram",
+      "keyword": "specific energy diagram",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.296",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "momentum depth diagram",
+      "keyword": "momentum depth diagram",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.296",
+      "notes": "Textbook/prep phrasing crosswalk: search \"momentum depth\" in your own notes, but use the handbook term \"Momentum Depth Diagram\"."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "sewage flow ratio curves",
+      "keyword": "sewage flow ratio curves",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.294",
+      "notes": "High-value chart/table/diagram search. Direct formula/law style heading."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "Values of Hazen-Williams Coefficient C",
+      "keyword": "values of hazen-williams coefficient c",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.298",
+      "notes": "Pipe-material coefficient table directly under Hazen-Williams."
+    },
+    {
+      "subject": "Water Resources and Environmental Engineering",
+      "concept": "sprinkler K factors",
+      "keyword": "sprinkler k factors",
+      "handbook_section": "Civil Engineering - Environmental Engineering",
+      "page_range": "p.299",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "vertical curves",
+      "keyword": "vertical curves",
+      "handbook_section": "Civil Engineering - Vertical Curves",
+      "page_range": "p.301",
+      "notes": "Textbook/prep phrasing crosswalk: search \"vertical curve k\" in your own notes, but use the handbook term \"Vertical Curves\"."
+    },
+    {
+      "subject": "Transportation Engineering",
+      "concept": "horizontal curves",
+      "keyword": "horizontal curves",
+      "handbook_section": "Civil Engineering - Horizontal Curves",
+      "page_range": "p.302",
+      "notes": "Textbook/prep phrasing crosswalk: search \"horizontal curve\" in your own notes, but use the handbook term \"Horizontal Curves\"."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "MASS HAUL DIAGRAM",
+      "keyword": "mass haul diagram",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "High-value chart/table/diagram search."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "earthwork formulas",
+      "keyword": "earthwork formulas",
+      "handbook_section": "Civil Engineering - Latitudes and Departures",
+      "page_range": "p.309",
+      "notes": "Textbook/prep phrasing crosswalk: search \"average end area\" in your own notes, but use the handbook term \"Earthwork formulas\"."
+    },
+    {
+      "subject": "Surveying",
+      "concept": "area formulas",
+      "keyword": "area formulas",
+      "handbook_section": "Civil Engineering - Area formulas",
+      "page_range": "p.310",
+      "notes": "Textbook/prep phrasing crosswalk: search \"trapezoidal rule\" in your own notes, but use the handbook term \"Area formulas\"."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "simply supported beam slopes and deflections",
+      "keyword": "simply supported beam slopes and deflections",
+      "handbook_section": "Mechanics of Materials - Elastic Strain Energy",
+      "page_range": "p.139",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Mechanics of Materials",
+      "concept": "cantilevered beam slopes and deflections",
+      "keyword": "cantilevered beam slopes and deflections",
+      "handbook_section": "Mechanics of Materials - Elastic Strain Energy",
+      "page_range": "p.140",
+      "notes": "Index-seeded exact handbook vocabulary."
+    },
+    {
+      "subject": "Fluid Mechanics",
+      "concept": "Moody, Darcy, or Stanton friction factor diagram",
+      "keyword": "moody darcy or stanton friction factor diagram",
+      "handbook_section": "Fluid Mechanics - Aerodynamics",
+      "page_range": "p.200",
+      "notes": "High-value chart/table/diagram search. Direct formula/law style heading."
+    }
+  ],
+  "terminology_mapping": [
+    {
+      "textbook_term": "beam bending",
+      "handbook_search_term": "beams--flexure"
+    },
+    {
+      "textbook_term": "flexural stress",
+      "handbook_search_term": "beams--flexure"
+    },
+    {
+      "textbook_term": "section modulus",
+      "handbook_search_term": "beams--flexure"
+    },
+    {
+      "textbook_term": "earth pressure",
+      "handbook_search_term": "Horizontal Stress Profiles and Forces"
+    },
+    {
+      "textbook_term": "retaining wall pressure",
+      "handbook_search_term": "retaining walls"
+    },
+    {
+      "textbook_term": "terzaghi bearing capacity",
+      "handbook_search_term": "ultimate bearing capacity"
+    },
+    {
+      "textbook_term": "atterberg limits",
+      "handbook_search_term": "Plasticity index"
+    },
+    {
+      "textbook_term": "soil gradation",
+      "handbook_search_term": "Coefficient of uniformity / Coefficient of concavity (or curvature)"
+    },
+    {
+      "textbook_term": "curve number",
+      "handbook_search_term": "Natural Resources Conservation Service (NRCS)"
+    },
+    {
+      "textbook_term": "nrcs runoff",
+      "handbook_search_term": "Natural Resources Conservation Service (NRCS)"
+    },
+    {
+      "textbook_term": "scs runoff",
+      "handbook_search_term": "Soil Conservation Service (SCS)"
+    },
+    {
+      "textbook_term": "rational method",
+      "handbook_search_term": "rational formula"
+    },
+    {
+      "textbook_term": "peak runoff equation",
+      "handbook_search_term": "rational formula"
+    },
+    {
+      "textbook_term": "open channel flow",
+      "handbook_search_term": "Manning's equation"
+    },
+    {
+      "textbook_term": "pipe friction",
+      "handbook_search_term": "Darcy-Weisbach equation"
+    },
+    {
+      "textbook_term": "moody diagram",
+      "handbook_search_term": "Moody, Darcy, or Stanton friction factor diagram"
+    },
+    {
+      "textbook_term": "pipe head loss",
+      "handbook_search_term": "circular pipe head loss equation"
+    },
+    {
+      "textbook_term": "hydrant flow",
+      "handbook_search_term": "Formula for Calculating Rated Capacity at 20 psi from Fire Hydrant"
+    },
+    {
+      "textbook_term": "sight distance",
+      "handbook_search_term": "stopping sight distance"
+    },
+    {
+      "textbook_term": "speed-density relationship",
+      "handbook_search_term": "Greenshields model"
+    },
+    {
+      "textbook_term": "trip distribution",
+      "handbook_search_term": "gravity model"
+    },
+    {
+      "textbook_term": "mode choice",
+      "handbook_search_term": "logit models"
+    },
+    {
+      "textbook_term": "cut and fill",
+      "handbook_search_term": "earthwork formulas"
+    },
+    {
+      "textbook_term": "average end area",
+      "handbook_search_term": "Average End Area Formula"
+    },
+    {
+      "textbook_term": "prismoidal",
+      "handbook_search_term": "Prismoidal Formula"
+    },
+    {
+      "textbook_term": "earned value",
+      "handbook_search_term": "earned-value analysis"
+    },
+    {
+      "textbook_term": "critical path",
+      "handbook_search_term": "CPM precedence relationships"
+    },
+    {
+      "textbook_term": "cpi",
+      "handbook_search_term": "cost performance index"
+    },
+    {
+      "textbook_term": "spi",
+      "handbook_search_term": "schedule performance index"
+    },
+    {
+      "textbook_term": "present worth factor",
+      "handbook_search_term": "interest rate tables"
+    },
+    {
+      "textbook_term": "future worth factor",
+      "handbook_search_term": "interest rate tables"
+    },
+    {
+      "textbook_term": "free body diagram",
+      "handbook_search_term": "equilibrium requirements, system of forces"
+    }
+  ]
+}
