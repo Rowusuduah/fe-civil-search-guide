@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'" />
     <meta
       name="description"
       content="FE Civil handbook search intelligence guide with curated tabs, symbol lookups, memorize-first terms, and full dataset search."
@@ -18,7 +19,7 @@
     <div class="app-shell">
       <header class="topbar">
         <div class="brand-lockup">
-          <div class="brand-mark">FE</div>
+          <div class="brand-mark" aria-hidden="true">FE</div>
           <div>
             <p class="brand-kicker">Civil Exam Field Manual</p>
             <h1>Search Intelligence Guide</h1>
@@ -58,28 +59,28 @@
 
       <section class="launch-strip" id="launch-strip"></section>
 
-      <nav class="tab-rail" aria-label="Guide sections">
-        <button class="tab-button active" data-tab="overview">Overview</button>
-        <button class="tab-button" data-tab="memorize">Memorize 40</button>
-        <button class="tab-button" data-tab="keywords">Top 100</button>
-        <button class="tab-button" data-tab="formulas">Formulas</button>
-        <button class="tab-button" data-tab="symbols">Symbols</button>
-        <button class="tab-button" data-tab="tables">Tables</button>
-        <button class="tab-button" data-tab="structure">Structure Map</button>
-        <button class="tab-button" data-tab="dataset">Master Dataset</button>
-        <button class="tab-button" data-tab="qa">QA + Prompt</button>
+      <nav class="tab-rail" role="tablist" aria-label="Guide sections">
+        <button class="tab-button active" role="tab" aria-selected="true" data-tab="overview" aria-controls="tab-overview">Overview</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="memorize" aria-controls="tab-memorize">Memorize 40</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="keywords" aria-controls="tab-keywords">Top 100</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="formulas" aria-controls="tab-formulas">Formulas</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="symbols" aria-controls="tab-symbols">Symbols</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="tables" aria-controls="tab-tables">Tables</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="structure" aria-controls="tab-structure">Structure Map</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="dataset" aria-controls="tab-dataset">Master Dataset</button>
+        <button class="tab-button" role="tab" aria-selected="false" data-tab="qa" aria-controls="tab-qa">QA + Prompt</button>
       </nav>
 
       <main class="panel-stack">
-        <section class="tab-panel active" id="tab-overview"></section>
-        <section class="tab-panel" id="tab-memorize"></section>
-        <section class="tab-panel" id="tab-keywords"></section>
-        <section class="tab-panel" id="tab-formulas"></section>
-        <section class="tab-panel" id="tab-symbols"></section>
-        <section class="tab-panel" id="tab-tables"></section>
-        <section class="tab-panel" id="tab-structure"></section>
-        <section class="tab-panel" id="tab-dataset"></section>
-        <section class="tab-panel" id="tab-qa"></section>
+        <section class="tab-panel active" role="tabpanel" id="tab-overview" aria-labelledby="tab-overview-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-memorize" aria-labelledby="tab-memorize-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-keywords" aria-labelledby="tab-keywords-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-formulas" aria-labelledby="tab-formulas-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-symbols" aria-labelledby="tab-symbols-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-tables" aria-labelledby="tab-tables-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-structure" aria-labelledby="tab-structure-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-dataset" aria-labelledby="tab-dataset-btn"></section>
+        <section class="tab-panel" role="tabpanel" id="tab-qa" aria-labelledby="tab-qa-btn"></section>
       </main>
     </div>
 
@@ -99,13 +100,15 @@
           id="jump-input"
           class="jump-input"
           type="search"
+          aria-label="Jump search across curated lists"
+          maxlength="200"
           placeholder="Try Manning's equation, PHF, effective stress, Q=CiA..."
         />
         <div class="jump-results" id="jump-results"></div>
       </div>
     </div>
 
-    <script src="./data.js"></script>
-    <script src="./app.js"></script>
+    <script src="./data.js" defer></script>
+    <script src="./app.js" defer></script>
   </body>
 </html>

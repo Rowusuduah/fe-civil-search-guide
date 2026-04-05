@@ -1,25 +1,51 @@
 const data = window.FE_CIVIL_SITE_DATA;
 
+if (!data || !data.rankings || !data.memorize40 || !data.masterDataset) {
+  document.body.innerHTML = `
+    <div style="max-width:480px;margin:80px auto;padding:32px;text-align:center;font-family:sans-serif;">
+      <h2 style="color:#c0392b;">Failed to load data</h2>
+      <p style="color:#5e6b74;">The data file could not be loaded. Make sure <code>data.js</code> is in the same directory as this page.</p>
+    </div>`;
+  throw new Error("FE_CIVIL_SITE_DATA missing or malformed");
+}
+
 const tabButtons = [...document.querySelectorAll(".tab-button")];
 const tabPanels = [...document.querySelectorAll(".tab-panel")];
 
 const tabMeta = {
-  overview: { label: "Overview" },
-  memorize: { label: "Memorize 40" },
-  keywords: { label: "Top 100" },
-  formulas: { label: "Formulas" },
-  symbols: { label: "Symbols" },
-  tables: { label: "Tables" },
-  structure: { label: "Structure Map" },
-  dataset: { label: "Master Dataset" },
-  qa: { label: "QA + Prompt" },
+  overview: { render: renderOverview },
+  memorize: { render: renderMemorize },
+  keywords: { render: () => renderRanking(
+    "tab-keywords",
+    "Top 100 Search Terms",
+    "Curated exact-word searches to reach the right handbook location quickly.",
+    data.rankings.top_keywords
+  )},
+  formulas: { render: () => renderRanking(
+    "tab-formulas",
+    "Top 50 Formula Terms",
+    "Best formula-style searches when questions hinge on equation names, method names, or model names.",
+    data.rankings.top_formulas
+  )},
+  symbols: { render: renderSymbols },
+  tables: { render: () => renderRanking(
+    "tab-tables",
+    "Top 30 Table / Chart Searches",
+    "High-value table, chart, and diagram searches for visual handbook lookup.",
+    data.rankings.top_tables
+  )},
+  structure: { render: renderStructure },
+  dataset: { render: renderDataset },
+  qa: { render: renderQA },
 };
 
+const renderedTabs = new Set();
+
 const curatedJumpItems = [
-  ...data.rankings.top_keywords.map((item) => ({ ...item, tab: "keywords", jumpKey: item.keyword })),
-  ...data.rankings.top_formulas.map((item) => ({ ...item, tab: "formulas", jumpKey: item.keyword })),
-  ...data.rankings.top_tables.map((item) => ({ ...item, tab: "tables", jumpKey: item.keyword })),
-  ...data.rankings.top_symbols.map((item) => ({ ...item, tab: "symbols", jumpKey: item.symbol })),
+  ...(data.rankings.top_keywords || []).map((item) => ({ ...item, tab: "keywords", jumpKey: item.keyword })),
+  ...(data.rankings.top_formulas || []).map((item) => ({ ...item, tab: "formulas", jumpKey: item.keyword })),
+  ...(data.rankings.top_tables || []).map((item) => ({ ...item, tab: "tables", jumpKey: item.keyword })),
+  ...(data.rankings.top_symbols || []).map((item) => ({ ...item, tab: "symbols", jumpKey: item.symbol })),
   ...data.memorize40.map((item) => ({
     tab: "memorize",
     jumpKey: item.search_term,
@@ -34,6 +60,14 @@ const toastRoot = document.createElement("div");
 toastRoot.className = "toast-stack";
 document.body.appendChild(toastRoot);
 
+function debounce(fn, ms) {
+  let timer;
+  return function (...args) {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn.apply(this, args), ms);
+  };
+}
+
 tabButtons.forEach((button) => {
   button.addEventListener("click", () => activateTab(button.dataset.tab, { updateHash: true }));
 });
@@ -41,8 +75,8 @@ tabButtons.forEach((button) => {
 document.addEventListener("click", async (event) => {
   const copyButton = event.target.closest("[data-copy-term]");
   if (copyButton) {
-    await copyText(copyButton.dataset.copyTerm);
-    showToast(`Copied "${copyButton.dataset.copyTerm}"`);
+    const ok = await copyText(copyButton.dataset.copyTerm);
+    showToast(ok ? `Copied "${copyButton.dataset.copyTerm}"` : "Copy failed — try manually");
     return;
   }
 
@@ -81,13 +115,15 @@ window.addEventListener("hashchange", () => {
 document.getElementById("open-jump-search").addEventListener("click", openJumpSearch);
 document.getElementById("close-jump-search").addEventListener("click", closeJumpSearch);
 document.getElementById("close-jump-search-button").addEventListener("click", closeJumpSearch);
-document.getElementById("jump-input").addEventListener("input", renderJumpResults);
+document.getElementById("jump-input").addEventListener("input", debounce(renderJumpResults, 120));
 document.addEventListener("keydown", (event) => {
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
     event.preventDefault();
     openJumpSearch();
   }
-  if (event.key === "Escape") closeJumpSearch();
+  if (event.key === "Escape" && !document.getElementById("search-drawer").hidden) {
+    closeJumpSearch();
+  }
 });
 
 function parseHashTab() {
@@ -97,9 +133,21 @@ function parseHashTab() {
   return tabMeta[tab] ? tab : "overview";
 }
 
+function ensureRendered(name) {
+  if (renderedTabs.has(name)) return;
+  renderedTabs.add(name);
+  const meta = tabMeta[name];
+  if (meta?.render) meta.render();
+}
+
 function activateTab(name, options = { updateHash: true }) {
   if (!tabMeta[name]) return;
-  tabButtons.forEach((button) => button.classList.toggle("active", button.dataset.tab === name));
+  ensureRendered(name);
+  tabButtons.forEach((button) => {
+    const isActive = button.dataset.tab === name;
+    button.classList.toggle("active", isActive);
+    button.setAttribute("aria-selected", String(isActive));
+  });
   tabPanels.forEach((panel) => panel.classList.toggle("active", panel.id === `tab-${name}`));
   if (options.updateHash) {
     window.history.replaceState(null, "", `#${name}`);
@@ -111,15 +159,16 @@ function escapeHtml(value) {
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
-    .replaceAll('"', "&quot;");
+    .replaceAll('"', "&quot;")
+    .replaceAll("'", "&#39;");
 }
 
 function normalize(value) {
   return String(value ?? "")
     .toLowerCase()
-    .replaceAll("’", "'")
-    .replaceAll("—", "-")
-    .replaceAll("–", "-");
+    .replaceAll("\u2019", "'")
+    .replaceAll("\u2014", "-")
+    .replaceAll("\u2013", "-");
 }
 
 function metaChips(parts) {
@@ -153,18 +202,23 @@ async function copyText(text) {
   try {
     if (navigator.clipboard?.writeText) {
       await navigator.clipboard.writeText(text);
-      return;
+      return true;
     }
   } catch {}
 
-  const helper = document.createElement("textarea");
-  helper.value = text;
-  helper.style.position = "fixed";
-  helper.style.opacity = "0";
-  document.body.appendChild(helper);
-  helper.select();
-  document.execCommand("copy");
-  helper.remove();
+  try {
+    const helper = document.createElement("textarea");
+    helper.value = text;
+    helper.style.position = "fixed";
+    helper.style.opacity = "0";
+    document.body.appendChild(helper);
+    helper.select();
+    const ok = document.execCommand("copy");
+    helper.remove();
+    return ok;
+  } catch {
+    return false;
+  }
 }
 
 function showToast(message) {
@@ -172,7 +226,7 @@ function showToast(message) {
   toast.className = "toast";
   toast.textContent = message;
   toastRoot.appendChild(toast);
-  requestAnimationFrame(() => toast.classList.add("visible"));
+  requestAnimationFrame(() => requestAnimationFrame(() => toast.classList.add("visible")));
   setTimeout(() => {
     toast.classList.remove("visible");
     setTimeout(() => toast.remove(), 220);
@@ -224,11 +278,11 @@ function simpleMarkdownToHtml(text) {
 }
 
 function renderHero() {
-  const summary = data.summary;
+  const summary = data.summary || {};
   const heroStats = document.getElementById("hero-stats");
   heroStats.innerHTML = [
-    ["Dataset Entries", summary.dataset_entries.toLocaleString()],
-    ["Mapped Sections", String(summary.structure_sections)],
+    ["Dataset Entries", (summary.dataset_entries || 0).toLocaleString()],
+    ["Mapped Sections", String(summary.structure_sections || 0)],
     ["Memorize-First Terms", String(data.memorize40.length)],
   ]
     .map(
@@ -265,7 +319,7 @@ function renderHero() {
     {
       tab: "symbols",
       title: "Symbol Moves",
-      copy: "Use notation like Q=CiA, Mc/I, VQ/It, and σ'=σ-u when symbols are faster than names.",
+      copy: "Use notation like Q=CiA, Mc/I, VQ/It, and \u03C3'=\u03C3-u when symbols are faster than names.",
       meta: "Notation-first shortcuts",
     },
     {
@@ -360,7 +414,7 @@ function renderOverview() {
           </div>
           <div class="bullet-item">
             <strong>Use symbols when they are shorter and more unique.</strong>
-            <span class="muted">Examples: ${inlineCode("Q=CiA")}, ${inlineCode("Mc/I")}, ${inlineCode("σ'=σ-u")}, and ${inlineCode("PHF")}.</span>
+            <span class="muted">Examples: ${inlineCode("Q=CiA")}, ${inlineCode("Mc/I")}, ${inlineCode("\u03C3'=\u03C3-u")}, and ${inlineCode("PHF")}.</span>
           </div>
         </div>
       </article>
@@ -369,7 +423,7 @@ function renderOverview() {
       <article class="card">
         <h3>Downloads</h3>
         <div class="downloads">
-          ${data.downloads
+          ${(data.downloads || [])
             .map(
               (file) => `
                 <a class="download-link" href="./${encodeURIComponent(file.href)}">
@@ -383,7 +437,8 @@ function renderOverview() {
       <article class="card">
         <h3>Sources</h3>
         <div class="downloads">
-          ${data.sources
+          ${(data.sources || [])
+            .filter((source) => /^https?:\/\//.test(source.url) || source.url.startsWith("./") || source.url.startsWith("../"))
             .map(
               (source) => `
                 <a class="source-link" href="${escapeHtml(source.url)}">
@@ -461,7 +516,7 @@ function renderRanking(panelId, title, description, list, key = "keyword") {
       </div>
     </div>
     <div class="rank-list">
-      ${list
+      ${(list || [])
         .map(
           (item, index) => `
             <article class="rank-item">
@@ -490,7 +545,7 @@ function renderSymbols() {
       </div>
     </div>
     <div class="symbol-list">
-      ${data.rankings.top_symbols
+      ${(data.rankings.top_symbols || [])
         .map(
           (item, index) => `
             <article class="symbol-item">
@@ -528,7 +583,7 @@ function renderStructure() {
           </tr>
         </thead>
         <tbody>
-          ${data.structureMap
+          ${(data.structureMap || [])
             .map(
               (row) => `
                 <tr>
@@ -556,10 +611,10 @@ function renderDataset() {
       <button class="action-button subtle" type="button" id="clear-dataset-filters">Clear Filters</button>
     </div>
     <div class="controls">
-      <input id="dataset-search" type="search" placeholder="Search Manning's equation, PHF, effective stress, Q=CiA..." />
+      <input id="dataset-search" type="search" maxlength="200" placeholder="Search Manning's equation, PHF, effective stress, Q=CiA..." />
       <select id="dataset-subject">
         <option value="">All subjects</option>
-        ${[...new Set(data.masterDataset.map((row) => row.subject))]
+        ${[...new Set(data.masterDataset.map((row) => row.subject).filter(Boolean))]
           .sort()
           .map((subject) => `<option value="${escapeHtml(subject)}">${escapeHtml(subject)}</option>`)
           .join("")}
@@ -599,14 +654,14 @@ function renderDataset() {
       if (!matchesSubject) return false;
       if (!query) return true;
       const haystack = [
-        row.subject,
-        row.concept,
-        row.primary_search_term,
+        row.subject || "",
+        row.concept || "",
+        row.primary_search_term || "",
         (row.alternate_terms || []).join(" "),
         (row.symbol_terms || []).join(" "),
-        row.handbook_section,
-        row.page_range,
-        row.notes,
+        row.handbook_section || "",
+        row.page_range || "",
+        row.notes || "",
       ]
         .join(" ")
         .toLowerCase();
@@ -647,7 +702,8 @@ function renderDataset() {
       .join("");
   };
 
-  searchInput.addEventListener("input", renderRows);
+  const debouncedRender = debounce(renderRows, 150);
+  searchInput.addEventListener("input", debouncedRender);
   subjectSelect.addEventListener("change", renderRows);
   clearButton.addEventListener("click", () => {
     searchInput.value = "";
@@ -670,11 +726,11 @@ function renderQA() {
     <div class="grid two">
       <article class="card">
         <h3>QA Report</h3>
-        <div class="markdown">${simpleMarkdownToHtml(data.qaReport)}</div>
+        <div class="markdown">${simpleMarkdownToHtml(data.qaReport || "")}</div>
       </article>
       <article class="card warm">
         <h3>Prompt Improvements</h3>
-        <div class="markdown">${simpleMarkdownToHtml(data.promptImprovements)}</div>
+        <div class="markdown">${simpleMarkdownToHtml(data.promptImprovements || "")}</div>
       </article>
     </div>
   `;
@@ -770,31 +826,9 @@ function groupBy(rows, key) {
 
 function init() {
   renderHero();
-  renderOverview();
-  renderMemorize();
-  renderRanking(
-    "tab-keywords",
-    "Top 100 Search Terms",
-    "Curated exact-word searches to reach the right handbook location quickly.",
-    data.rankings.top_keywords
-  );
-  renderRanking(
-    "tab-formulas",
-    "Top 50 Formula Terms",
-    "Best formula-style searches when questions hinge on equation names, method names, or model names.",
-    data.rankings.top_formulas
-  );
-  renderSymbols();
-  renderRanking(
-    "tab-tables",
-    "Top 30 Table / Chart Searches",
-    "High-value table, chart, and diagram searches for visual handbook lookup.",
-    data.rankings.top_tables
-  );
-  renderStructure();
-  renderDataset();
-  renderQA();
-  activateTab(parseHashTab(), { updateHash: false });
+  const startTab = parseHashTab();
+  ensureRendered(startTab);
+  activateTab(startTab, { updateHash: false });
 }
 
 init();
